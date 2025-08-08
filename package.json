@@ -1,0 +1,17 @@
+{
+  "name": "sita-test",
+  "version": "1.0.0",
+  "description": "Test suite for URL fetching function",
+  "main": "question_1.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  }
+}
